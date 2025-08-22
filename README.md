@@ -34,5 +34,5 @@ Live : https://ai-trip-planner-umber-beta.vercel.app/
 
 ## Author
 
-Bhavishya Parmar
-Email : parmarbhavishya@gmail.com
+Besta Vinodini
+Email : bestavinodini@gmail.com
